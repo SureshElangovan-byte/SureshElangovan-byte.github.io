@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suresh Elangovan</title>
+<meta name="claude:search" content="Personal website draft for Suresh Elangovan. A one-page profile with sections for learning, speaking, articles and contact. Simple portfolio with a side menu.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#1f2a37;--mute:#5b6776;--line:#e3e9f0;--accent:#1d5fa8;--band:#f0f6fc;--on:#1f2a37;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4rem)}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;line-height:1.15;margin:0}
+h1{font-size:clamp(2.2rem,6vw,3.5rem);font-weight:700}
+.hero{display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:space-between;gap:2rem}
+.photo{text-align:center}
+.frame{width:11rem;height:11rem;border-radius:50%;border:4px solid #fff;outline:1px solid var(--line);background:#e2edf8;overflow:hidden;display:grid;place-items:center;color:var(--mute)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.photo label{display:inline-block;margin-top:.7rem;color:var(--accent);font-weight:600;cursor:pointer}
+.photo input{position:absolute;opacity:0;width:1px;height:1px}
+.photo label:focus-within{outline:3px solid var(--accent)}
+[hidden]{display:none!important}
+h2{font-size:1.7rem;margin-bottom:.8rem}
+header{background:var(--band);color:var(--on);padding:4rem 1.25rem 3rem}
+.wrap{max-width:62rem;margin:auto}
+header p{max-width:34rem;font-size:1.2rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);padding:.7rem 1.25rem;z-index:2}
+nav .wrap{display:flex;gap:1.4rem;overflow-x:auto;white-space:nowrap}
+a{color:var(--accent)}
+nav a{text-decoration:none;font-weight:600}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+main{padding:0 1.25rem}
+section{display:grid;grid-template-columns:14rem 1fr;gap:1rem;padding:2.8rem 0;border-bottom:1px solid var(--line)}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:6.5rem 1fr;gap:1rem;padding:.7rem 0}
+li+li{border-top:1px dashed var(--line)}
+li span{color:var(--mute)}
+li strong{display:block}
+.wins,.wins li{display:block}
+.wins li{padding:.5rem 0}
+.tags{display:flex;flex-wrap:wrap;gap:.6rem;align-content:start}
+.tags li,.tags li+li{display:block;border:1px solid var(--line);background:var(--band);border-radius:4px;padding:.3rem .8rem}
+footer{padding:2rem 1.25rem;color:var(--mute)}
+@media(max-width:640px){section{grid-template-columns:1fr}li{grid-template-columns:5.5rem 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap hero">
+<div>
+<h1>Suresh Elangovan</h1>
+<p><strong>VP, Senior Data Engineer at AllianceBernstein</strong><br>Data engineering and technology leader with 20+ years of experience.</p>
+</div>
+<div class="photo">
+<div class="frame"><img src="photo.jpg" alt="Suresh Elangovan"></div>
+</div>
+</div></header>
+<nav aria-label="Sections"><div class="wrap">
+<a href="#about">About</a><a href="#achievements">Achievements</a><a href="#experience">Experience</a><a href="#topics">Topics</a><a href="#learning">Education</a><a href="#speaking">Speaking</a><a href="#review">Peer review</a><a href="#articles">Articles</a><a href="#contact">Contact</a>
+</div></nav>
+<main class="wrap">
+<section id="about"><h2>About</h2><div>I’m a data engineering and technology leader with 20+ years of experience architecting enterprise data platforms and leading large-scale modernization across cloud, on-premises and Hadoop environments. I specialize in Snowflake architecture, data migration, automated pipelines, performance engineering, platform governance and AI-enabled analytics. I combine hands-on technical depth with cross-functional leadership, executive communication and mentoring to deliver scalable, business-focused solutions. My experience spans investment management, banking and retail.</div></section>
+<section id="achievements"><h2>Key accomplishments</h2><ul class="wins">
+<li>Enabled 500+ users to move workflows and reporting from legacy platforms to Snowflake.</li>
+<li>Accelerated critical data processing by about 10× through redesign, tuning and cloud optimization.</li>
+<li>Migrated about 23 billion rows from a SQL Server table within a 15-hour window.</li>
+<li>Migrated 150 TB from Oracle, Netezza and vendor systems to Snowflake.</li>
+<li>Delivered ingestion and transformation for 400+ datasets and designed 1,000+ fact and dimension tables.</li>
+<li>Designed enterprise standards for Snowflake access control and a CI/CD framework.</li>
+<li>Mentored 25–50 colleagues and supported 100+ users through technology transitions.</li>
+</ul></section>
+<section id="experience"><h2>Experience by industry</h2><ul>
+<li><span>2022–now</span><div><strong>Investment management: AllianceBernstein</strong>Vice President, Senior Data Engineer (since October 2026); previously Assistant Vice President. Snowflake modernization, automated pipelines, AI-enabled analytics with Cortex Analyst, and platform access architecture.</div></li>
+<li><span>2020–2022</span><div><strong>Retail: Tractor Supply Company</strong>Senior Data Analyst. Led engineering teams, the move to Snowflake and reusable Python frameworks on Azure.</div></li>
+<li><span>2015–2020</span><div><strong>Banking: Truist Bank (employer: Cognizant Technology Solutions)</strong>Senior Data Analyst, working for Truist Bank. Hadoop data lakes, Informatica pipelines, data quality and dimensional modeling.</div></li>
+<li><span>2006–2015</span><div><strong>Banking: Bank of America (employer: Tata Consultancy Services)</strong>Information Technology Analyst, working for Bank of America, in India and the US. Large database migrations and mainframe and data integration solutions.</div></li>
+</ul></section>
+<section id="topics"><h2>Topics I speak and care about</h2><ul class="tags">
+<li>Enterprise Data Architecture</li><li>Snowflake Modernization</li><li>Data Engineering &amp; ELT</li><li>Cloud Migration</li><li>Data Modeling</li><li>SQL &amp; Python</li><li>CI/CD &amp; Automation</li><li>RBAC &amp; Governance</li><li>AI-Enabled Analytics</li><li>Vendor &amp; Stakeholder Management</li><li>Team Leadership</li>
+</ul></section>
+<section id="learning"><h2>Education and skills</h2><ul>
+<li><span>2006</span><div><strong>Master of Computer Applications</strong>Coimbatore Institute of Technology, Tamil Nadu, India</div></li>
+<li><span>2005</span><div><strong>Chairman, Cyberfest 2005</strong>National-level technical symposium in India, Coimbatore Institute of Technology.</div></li>
+<li><span>2003</span><div><strong>Bachelor of Computer Technology</strong>Coimbatore Institute of Technology, Tamil Nadu, India</div></li>
+<li><span>Tools</span><div>Snowflake, Azure, Databricks, SQL Server, Hadoop, SQL, Python, Airflow, Matillion, Qlik Replicate, Informatica, DataStage, Power BI and MicroStrategy.</div></li>
+</ul></section>
+<section id="speaking"><h2>Speaking</h2><ul>
+<li><span>2027</span><div><strong>Enterprise need for cloud modernization and AI-driven data analytics</strong>Nashville CIO evening gathering, organized by GBI Impact. January 13, 2027, The Hermitage Hotel, Nashville, TN 37219. Upcoming.</div></li>
+</ul></section>
+<section id="review"><h2>Peer review</h2><ul>
+<li><span>2026</span><div><strong>Peer reviewer: IIPESS 2027, INCSTIC 2027 and MISSF 2027</strong>Reviewed 6 research papers for these conferences through Microsoft CMT in December 2026. Areas: AI and machine learning, cybersecurity, data management, distributed systems, software quality, computer vision and wireless sensor networks.</div></li>
+</ul></section>
+<section id="articles"><h2>Articles and commentary</h2><ul>
+<li><span>2026</span><div><strong><a href="https://informaticsmagazine.com/qa/managing-analytics-costs-as-data-use-grows/" target="_blank" rel="noopener">Managing Analytics Costs as Data Use Grows</a></strong>Informatics Magazine, December 22, 2026. Expert contribution to a Q&amp;A.<br>My view: as data and analytics use grow, moving from a traditional warehouse to cloud storage with separate compute can lower storage costs, avoid resource contention and replace upfront hardware costs with pay-per-use, while opening the door to AI-driven analytics.</div></li>
+</ul></section>
+<section id="contact"><h2>Contact</h2><div><a href="https://github.com/SureshElangovan-byte" target="_blank" rel="noopener">GitHub</a><br><a href="https://linkedin.com/in/suresh-elangovan-035a5295" target="_blank" rel="noopener">LinkedIn</a><br><a href="mailto:suresh.ilangovan@gmail.com">suresh.ilangovan@gmail.com</a><br><a href="tel:+13023673936">+1 302-367-3936</a><br>Franklin, TN 37067</div></section>
+</main>
+<footer><div class="wrap">© 2026 Suresh Elangovan</div></footer>
+</body>
+</html>
