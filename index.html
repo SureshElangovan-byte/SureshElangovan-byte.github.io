@@ -30,7 +30,7 @@ h1{font-size:clamp(2.2rem,6vw,3.5rem);font-weight:700}
 .photo label:focus-within{outline:3px solid var(--accent)}
 [hidden]{display:none!important}
 h2{font-size:1.7rem;margin-bottom:.8rem}
-header{background:var(--band);color:var(--on);padding:4rem 1.25rem 3rem}
+header{background:linear-gradient(90deg,rgba(240,246,252,.75) 45%,rgba(240,246,252,0) 75%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201200%20320%22%20fill%3D%22none%22%20stroke%3D%22%231d5fa8%22%20stroke-width%3D%222%22%20opacity%3D%22.16%22%3E%3Cellipse%20cx%3D%2270%22%20cy%3D%2240%22%20rx%3D%2226%22%20ry%3D%229%22/%3E%3Cpath%20d%3D%22M44%2040v44c0%205%2012%209%2026%209s26-4%2026-9v-44M44%2055c0%205%2012%209%2026%209s26-4%2026-9M44%2070c0%205%2012%209%2026%209s26-4%2026-9%22/%3E%3Cellipse%20cx%3D%2270%22%20cy%3D%22210%22%20rx%3D%2226%22%20ry%3D%229%22/%3E%3Cpath%20d%3D%22M44%20210v44c0%205%2012%209%2026%209s26-4%2026-9v-44M44%20225c0%205%2012%209%2026%209s26-4%2026-9M44%20240c0%205%2012%209%2026%209s26-4%2026-9%22/%3E%3Cpath%20d%3D%22M96%2062H190L250%20140H330M96%20232H190L250%20160H330M410%20150H500M600%20150H690M790%20130H850L900%2070H960M790%20170H850L900%20240H960%22/%3E%3Crect%20x%3D%22330%22%20y%3D%22115%22%20width%3D%2280%22%20height%3D%2270%22%20rx%3D%2210%22/%3E%3Cpath%20d%3D%22M350%20135h40M350%20150h40M350%20165h24%22/%3E%3Crect%20x%3D%22500%22%20y%3D%22105%22%20width%3D%22100%22%20height%3D%2290%22%20rx%3D%226%22/%3E%3Cpath%20d%3D%22M500%20128h100M500%20150h100M500%20172h100M533%20105v90M566%20105v90%22/%3E%3Ccircle%20cx%3D%22740%22%20cy%3D%22150%22%20r%3D%2250%22/%3E%3Cpath%20d%3D%22M715%20130L765%20140L740%20180ZM740%20150L715%20130M740%20150L765%20140M740%20150L740%20180%22/%3E%3Ccircle%20cx%3D%22715%22%20cy%3D%22130%22%20r%3D%226%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%22765%22%20cy%3D%22140%22%20r%3D%226%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%22740%22%20cy%3D%22180%22%20r%3D%226%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%22740%22%20cy%3D%22150%22%20r%3D%226%22%20fill%3D%22%231d5fa8%22/%3E%3Cpath%20d%3D%22M960%2030v80h130M975%20110V85h16v25M1003%20110V65h16v45M1031%20110V75h16v35M1059%20110V45h16v65%22/%3E%3Cpath%20d%3D%22M960%20200v80h130M970%20265l30-25%2028%2014%2030-38%2026%2010%22/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22232%22%20r%3D%224%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%22465%22%20cy%3D%22150%22%20r%3D%224%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%22645%22%20cy%3D%22150%22%20r%3D%224%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%22850%22%20cy%3D%22130%22%20r%3D%224%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%22850%22%20cy%3D%22170%22%20r%3D%224%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%221140%22%20cy%3D%22150%22%20r%3D%224%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%221175%22%20cy%3D%2260%22%20r%3D%224%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%221150%22%20cy%3D%22265%22%20r%3D%224%22%20fill%3D%22%231d5fa8%22/%3E%3C/svg%3E") center/cover no-repeat var(--band);color:var(--on);padding:4rem 1.25rem 3rem}
 .wrap{max-width:62rem;margin:auto}
 header p{max-width:34rem;font-size:1.2rem}
 nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);padding:.7rem 1.25rem;z-index:2}
@@ -57,17 +57,24 @@ footer{padding:2rem 1.25rem;color:var(--mute)}
 <header><div class="wrap hero">
 <div>
 <h1>Suresh Elangovan</h1>
-<p><strong>VP, Senior Data Engineer at AllianceBernstein</strong><br>Data engineering and technology leader with 20+ years of experience.</p>
+<p><strong>VP, Senior Data Engineering Professional at AllianceBernstein</strong><br>Data engineering and technology leader with 20+ years of experience.</p>
 </div>
 <div class="photo">
 <div class="frame"><img src="photo.jpg" alt="Suresh Elangovan"></div>
 </div>
 </div></header>
 <nav aria-label="Sections"><div class="wrap">
-<a href="#about">About</a><a href="#achievements">Achievements</a><a href="#experience">Experience</a><a href="#topics">Topics</a><a href="#learning">Education</a><a href="#speaking">Speaking</a><a href="#review">Peer review</a><a href="#articles">Articles</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#background">Background</a><a href="#achievements">Achievements</a><a href="#experience">Experience</a><a href="#topics">Topics</a><a href="#learning">Education</a><a href="#speaking">Speaking</a><a href="#review">Peer review</a><a href="#articles">Articles</a><a href="#contact">Contact</a>
 </div></nav>
 <main class="wrap">
 <section id="about"><h2>About</h2><div>I’m a data engineering and technology leader with 20+ years of experience architecting enterprise data platforms and leading large-scale modernization across cloud, on-premises and Hadoop environments. I specialize in Snowflake architecture, data migration, automated pipelines, performance engineering, platform governance and AI-enabled analytics. I combine hands-on technical depth with cross-functional leadership, executive communication and mentoring to deliver scalable, business-focused solutions. My experience spans investment management, banking and retail.</div></section>
+<section id="background"><h2>My data background</h2><ul class="wins">
+<li><strong>Where I started</strong>My data career began in 2006 with mainframe and data integration work and large database migrations, moving data from Informix to DB2 and from DB2 to HP Vertica and Netezza.</li>
+<li><strong>Big data</strong>I then built pipelines into Hadoop data lakes from mainframes, databases, flat files and JSON sources, with automated validation in Python and a focus on data quality and dimensional modeling.</li>
+<li><strong>Cloud modernization</strong>Since 2020 I have worked on moving data and reporting to Snowflake, building reusable Python and ELT frameworks with CI/CD, and tuning for performance and cost.</li>
+<li><strong>Governance</strong>I design access control and onboarding standards so platforms stay consistent and secure as more people use them.</li>
+<li><strong>AI-enabled analytics</strong>Today I also build self-service reporting with Snowflake Cortex Analyst, semantic views and reusable AI skills.</li>
+</ul></section>
 <section id="achievements"><h2>Key accomplishments</h2><ul class="wins">
 <li>Enabled 500+ users to move workflows and reporting from legacy platforms to Snowflake.</li>
 <li>Accelerated critical data processing by about 10× through redesign, tuning and cloud optimization.</li>
